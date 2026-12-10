@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<manifest>
+  <remote name="the-heaven-star" fetch="https://github.com/the-heaven-star/" />
+  <remote name="lineage" fetch="https://github.com/LineageOS/" />
+  <default remote="the-heaven-star" revision="refs/heads/main" sync-j="8" />
+
+  <project name="kernel_motorola_sm6375-7.3" path="src/kernel-7.3" revision="refs/heads/android18-7.3" clone-depth="1" />
+  <project name="kernel_motorola_sm6375-6.18-vendor" path="src/vendor-6.18" revision="refs/heads/main" />
+  <project name="kernel_motorola_sm6375-6.1" path="src/kernel-6.1-dt" revision="refs/heads/lineage-24.0" clone-depth="1" />
+  <project name="kernel_bt_devicetree" path="src/dt/dt-bt" revision="refs/heads/sedona-6.1" />
+  <project name="kernel_data_devicetree" path="src/dt/dt-data" revision="refs/heads/sedona-6.1" />
+  <project name="kernel_video_devicetree" path="src/dt/dt-video" revision="refs/heads/sedona-6.1" />
+  <project name="kernel_wlan_devicetree" path="src/dt/dt-wlan" revision="refs/heads/sedona-6.1" />
+  <project name="kernel_build" path="src/kernel_build" revision="refs/heads/main" />
+  <project name="kernel_manifest" path="manifest" revision="refs/heads/main">
+    <linkfile src="gen-qcacld-config.py" dest="src/tools/gen-qcacld-config.py" />
+  </project>
+
+  <project name="android_bionic" path="tools/bionic" revision="ff3bb041547924ac1a7504e4b3bd3ea18169ca2f" upstream="refs/heads/lineage-24.0" remote="lineage" />
+  <project name="android_system_libufdt" path="tools/libufdt" revision="70c20864187df19f3e7d358ca8436f77d61a3f39" upstream="refs/heads/lineage-24.0" remote="lineage" />
+</manifest>
