@@ -6,11 +6,11 @@
 
   <project name="kernel_motorola_sm6375-7.3" path="src/kernel-7.3" revision="refs/heads/android18-7.3" clone-depth="1" />
   <project name="kernel_motorola_sm6375-6.18-vendor" path="src/vendor-6.18" revision="refs/heads/main" />
-  <project name="kernel_motorola_sm6375-6.1" path="src/kernel-6.1-dt" revision="refs/heads/lineage-24.0" clone-depth="1" />
-  <project name="kernel_bt_devicetree" path="src/dt/dt-bt" revision="refs/heads/sedona-6.1" />
-  <project name="kernel_data_devicetree" path="src/dt/dt-data" revision="refs/heads/sedona-6.1" />
-  <project name="kernel_video_devicetree" path="src/dt/dt-video" revision="refs/heads/sedona-6.1" />
-  <project name="kernel_wlan_devicetree" path="src/dt/dt-wlan" revision="refs/heads/sedona-6.1" />
+  <project name="kernel_motorola_sm6375-7.3-dt" path="src/kernel-7.3-dt" revision="refs/heads/lineage-24.0" clone-depth="1" />
+  <project name="kernel_bt_devicetree" path="src/dt/dt-bt" revision="refs/heads/sedona-7.3" />
+  <project name="kernel_data_devicetree" path="src/dt/dt-data" revision="refs/heads/sedona-7.3" />
+  <project name="kernel_video_devicetree" path="src/dt/dt-video" revision="refs/heads/sedona-7.3" />
+  <project name="kernel_wlan_devicetree" path="src/dt/dt-wlan" revision="refs/heads/sedona-7.3" />
   <project name="kernel_build" path="src/kernel_build" revision="refs/heads/main" />
   <project name="kernel_manifest" path="manifest" revision="refs/heads/main">
     <linkfile src="gen-qcacld-config.py" dest="src/tools/gen-qcacld-config.py" />
